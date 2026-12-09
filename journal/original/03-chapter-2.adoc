@@ -123,7 +123,7 @@ Sixth Month 7th, 1833.
 
 [verse]
 ____
-Tis time for amendment, my health has declined,
+`'Tis time for amendment, my health has declined,
 My vows are all broken, unpaid;
 In health I have murmured, midst blessings repined,
 And the Lord`'s righteous will disobeyed.
@@ -199,7 +199,8 @@ but permit me to tell thee that we are getting along very
 quietly and quite as comfortably as circumstances will admit.
 Mother has no cause for much anxiety on my account,
 which I esteem a favor--called to see us yesterday,
-thou knowest it is very pleasant to have the company of dear, but far more to be desired,
+thou knowest it is very pleasant to have the company of dear +++______+++,
+but far more to be desired,
 is the presence of Him who is strength in weakness,
 and a present helper in the needful time, to those who put their trust in Him.
 Is it a time in which you are sensibly partaking of the bread
@@ -513,7 +514,7 @@ It was soon evident that two parties had met,
 with sentiments and feelings very adverse one to the other.
 One party believed that Friends ought not to use the products of slave labor,
 and endeavored to show the necessity, propriety, and practicability,
-of abstaining therefrom; pressing their sentiments in away and manner,
+of abstaining therefrom; pressing their sentiments in a way and manner,
 which gave evidence that many of them were actuated by a wrong spirit,
 and that their zeal was not according to true knowledge.
 Some of those who opposed them were also vehement in their expressions of opposition,
